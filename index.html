@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhishek Mutthalkar | Full Stack Developer & Data Analyst</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <!-- 3D Background Canvas -->
+    <canvas id="bgCanvas"></canvas>
+
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="#home" class="logo">
+                <span class="logo-icon">AM</span>
+                <span class="logo-text">Abhishek</span>
+            </a>
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <button class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-left" data-aos="fade-up">
+                <div class="hero-badge">
+                    <span class="pulse-dot"></span>
+                    Full Stack Developer & Data Analyst
+                </div>
+                <h1 class="hero-title gradient-text">Abhishek Mutthalkar</h1>
+                <div class="typewriter-container">
+                    <div class="typewriter" id="typewriter"></div>
+                </div>
+                <p class="hero-subtitle">I build full-stack applications and analyze data to solve real-world problems.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#" class="btn btn-secondary">Download Resume</a>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-card glass">
+                        <p class="stat-value">9.36</p>
+                        <p class="stat-label">CGPA</p>
+                    </div>
+                    <div class="stat-card glass">
+                        <p class="stat-value count-up" data-target="3">0</p>
+                        <p class="stat-label">Projects</p>
+                    </div>
+                    <div class="stat-card glass">
+                        <p class="stat-value count-up" data-target="7">0</p>
+                        <p class="stat-label">Certificates</p>
+                    </div>
+                    <div class="stat-card glass">
+                        <p class="stat-value count-up" data-target="1">0</p>
+                        <p class="stat-label">Hackathon</p>
+                    </div>
+                </div>
+                <div class="visitor-counter glass">
+                    <p class="visitor-label">Visited by</p>
+                    <p class="visitor-count"><span id="visitorCount">—</span> developers</p>
+                </div>
+            </div>
+            <div class="hero-right" data-aos="fade-left">
+                <div class="profile-container">
+                    <div class="profile-ring">
+                        <img src="public/images/profile.jpg" alt="Abhishek Mutthalkar" class="profile-img" id="profileImg">
+                        <div class="profile-fallback" id="profileFallback">Abhishek</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image" data-aos="fade-right">
+                    <div class="image-frame glass">
+                        <img src="public/images/profile.jpg" alt="Abhishek Mutthalkar" class="about-img" id="aboutImg">
+                        <div class="about-fallback" id="aboutFallback">Abhishek</div>
+                    </div>
+                </div>
+                <div class="about-content" data-aos="fade-up">
+                    <p class="section-label">About Me</p>
+                    <h2 class="section-title">A quick story of who I am.</h2>
+                    <p class="about-text">I am Abhishek Mutthalkar, a BCA student at GH Raisoni Skilltech University, Nagpur with a CGPA of 9.36. I build full-stack web applications and analyze data to solve real problems. I completed industry simulations from JPMorgan Chase, Deloitte, and Tata, and participated in a 48-hour hackathon with my team NextByte_Core.</p>
+                    <div class="achievements-grid">
+                        <div class="achievement-card glass">
+                            <h3>Hackathon Developer</h3>
+                            <p>Tutedude 48-hour Web Dev Hackathon 2025</p>
+                        </div>
+                        <div class="achievement-card glass">
+                            <h3>9.36 CGPA</h3>
+                            <p>GH Raisoni Skilltech University</p>
+                        </div>
+                        <div class="achievement-card glass">
+                            <h3>Industry Simulations</h3>
+                            <p>JPMorgan Chase, Deloitte, Tata via Forage</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <p class="section-label">Skills</p>
+                <h2 class="section-title">What I Work With</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-panel glass" data-aos="fade-up" data-aos-delay="100">
+                    <div class="panel-header">
+                        <h3>Full Stack Development</h3>
+                        <span class="badge">Core</span>
+                    </div>
+                    <div class="skills-tags">
+                        <span class="skill-tag">React.js</span>
+                        <span class="skill-tag">Next.js</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Express.js</span>
+                        <span class="skill-tag">Python Flask</span>
+                        <span class="skill-tag">MongoDB</span>
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">Firebase</span>
+                        <span class="skill-tag">React Native</span>
+                        <span class="skill-tag">Expo</span>
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">JWT</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">GitHub</span>
+                        <span class="skill-tag">Vercel</span>
+                        <span class="skill-tag">Three.js</span>
+                        <span class="skill-tag">Chart.js</span>
+                        <span class="skill-tag">Tailwind CSS</span>
+                        <span class="skill-tag">REST APIs</span>
+                    </div>
+                </div>
+                <div class="skill-panel glass" data-aos="fade-up" data-aos-delay="200">
+                    <div class="panel-header">
+                        <h3>Data & Analytics</h3>
+                        <span class="badge">Analytics</span>
+                    </div>
+                    <div class="skills-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Pandas</span>
+                        <span class="skill-tag">NumPy</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">PL/SQL</span>
+                        <span class="skill-tag">Power BI</span>
+                        <span class="skill-tag">Microsoft Excel</span>
+                        <span class="skill-tag">Matplotlib</span>
+                        <span class="skill-tag">Data Analysis</span>
+                        <span class="skill-tag">Credit Risk Analysis</span>
+                        <span class="skill-tag">Quantitative Research</span>
+                        <span class="skill-tag">IAM</span>
+                        <span class="skill-tag">Ethical Hacking</span>
+                        <span class="skill-tag">Nmap</span>
+                        <span class="skill-tag">Wireshark</span>
+                        <span class="skill-tag">Metasploit</span>
+                        <span class="skill-tag">Burp Suite</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <p class="section-label">Projects</p>
+                <h2 class="section-title">Latest Work & Active Builds</h2>
+            </div>
+            <div class="projects-grid">
+                <article class="project-card glass" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-badges">
+                        <span class="badge">Hackathon</span>
+                        <span class="badge success">✅ Live</span>
+                    </div>
+                    <h3>OverXchange</h3>
+                    <p>I built OverXchange during Tutedude's 48-hour Web Development Hackathon with my team NextByte_Core. It is a food supply chain management platform with dual portals for vendors and suppliers, Razorpay payment integration, invoice generation, and real-time analytics dashboard.</p>
+                    <p class="project-stack">Stack: Python · Flask · MongoDB · JavaScript · Razorpay · Vercel</p>
+                    <a href="https://nexbyte-dev.vercel.app/" target="_blank" class="btn btn-small">Visit Project</a>
+                </article>
+                <article class="project-card glass" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-badges">
+                        <span class="badge">Full Stack</span>
+                        <span class="badge success">✅ Live</span>
+                    </div>
+                    <h3>NexByte Platform</h3>
+                    <p>I built NexByte as a full-stack platform combining a professional portfolio with client and intern management portals. It features Three.js 3D visuals, Google Generative AI integration, Puppeteer PDF invoice generation, and JWT production-grade security.</p>
+                    <p class="project-stack">Stack: React · Node.js · Express · MongoDB · Three.js · Google AI · JWT · Vercel</p>
+                    <a href="https://nexbyte-dev.vercel.app/" target="_blank" class="btn btn-small">Visit Project</a>
+                </article>
+                <article class="project-card glass" data-aos="fade-up" data-aos-delay="300">
+                    <div class="project-badges">
+                        <span class="badge">Mobile + Backend</span>
+                        <span class="badge">🔧 In Development</span>
+                    </div>
+                    <h3>Hyperlocal Delivery App</h3>
+                    <p>I am developing a hyperlocal delivery platform with three React Native apps — Customer, Store Owner, and Delivery Partner — powered by a single Node.js and MongoDB backend with geospatial queries, Google Maps, Cloudinary image uploads, and Meshy AI 3D product models.</p>
+                    <p class="project-stack">Stack: React Native · Expo · Node.js · MongoDB · Google Maps · Cloudinary · Meshy AI</p>
+                    <span class="btn btn-disabled">In Progress</span>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="certificates">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <p class="section-label">Certificates</p>
+                <h2 class="section-title">Verified Achievements</h2>
+            </div>
+            <div class="certificates-grid">
+                <article class="cert-card glass" data-aos="fade-up" data-aos-delay="100">
+                    <div class="cert-image">
+                        <img src="public/certificates/jpmorgan-quantitative-research-simulation.jpg" alt="JPMorgan Chase Quantitative Research Simulation" class="cert-img" data-cert="JPMorgan Chase Quantitative Research Simulation">
+                        <div class="cert-placeholder">JPMorgan Chase Quantitative Research Simulation</div>
+                    </div>
+                    <div class="cert-content">
+                        <h3>Quantitative Research Simulation</h3>
+                        <p>JPMorgan Chase — Mar 2026</p>
+                        <span class="badge-industry">Industry</span>
+                    </div>
+                </article>
+                <article class="cert-card glass" data-aos="fade-up" data-aos-delay="150">
+                    <div class="cert-image">
+                        <img src="public/certificates/jpmorgan-software-engineering-simulation.jpg" alt="JPMorgan Chase Software Engineering Simulation" class="cert-img" data-cert="JPMorgan Chase Software Engineering Simulation">
+                        <div class="cert-placeholder">JPMorgan Chase Software Engineering Simulation</div>
+                    </div>
+                    <div class="cert-content">
+                        <h3>Software Engineering Simulation</h3>
+                        <p>JPMorgan Chase — Jan 2026</p>
+                        <span class="badge-industry">Industry</span>
+                    </div>
+                </article>
+                <article class="cert-card glass" data-aos="fade-up" data-aos-delay="200">
+                    <div class="cert-image">
+                        <img src="public/certificates/deloitte-data-analytics-job-simulation.jpg" alt="Deloitte Data Analytics Job Simulation" class="cert-img" data-cert="Deloitte Data Analytics Job Simulation">
+                        <div class="cert-placeholder">Deloitte Data Analytics Job Simulation</div>
+                    </div>
+                    <div class="cert-content">
+                        <h3>Data Analytics Job Simulation</h3>
+                        <p>Deloitte — Jan 2026</p>
+                        <span class="badge-cyber">Cybersecurity</span>
+                    </div>
+                </article>
+                <article class="cert-card glass" data-aos="fade-up" data-aos-delay="250">
+                    <div class="cert-image">
+                        <img src="public/certificates/tata-cybersecurity-analyst-simulation.jpg" alt="Tata Cybersecurity Analyst Simulation" class="cert-img" data-cert="Tata Cybersecurity Analyst Simulation">
+                        <div class="cert-placeholder">Tata Cybersecurity Analyst Simulation</div>
+                    </div>
+                    <div class="cert-content">
+                        <h3>Cybersecurity Analyst Simulation</h3>
+                        <p>Tata — Mar 2026</p>
+                        <span class="badge-cyber">Cybersecurity</span>
+                    </div>
+                </article>
+                <article class="cert-card glass" data-aos="fade-up" data-aos-delay="300">
+                    <div class="cert-image">
+                        <img src="public/certificates/simplilearn-dsa-python.jpg" alt="Simplilearn DSA in Python" class="cert-img" data-cert="Simplilearn DSA in Python">
+                        <div class="cert-placeholder">Simplilearn DSA in Python</div>
+                    </div>
+                    <div class="cert-content">
+                        <h3>DSA in Python</h3>
+                        <p>Simplilearn — Oct 2025</p>
+                        <span class="badge-tech">Technical</span>
+                    </div>
+                </article>
+                <article class="cert-card glass" data-aos="fade-up" data-aos-delay="350">
+                    <div class="cert-image">
+                        <img src="public/certificates/simplilearn-ethical-hacking.jpg" alt="Simplilearn Ethical Hacking 101" class="cert-img" data-cert="Simplilearn Ethical Hacking 101">
+                        <div class="cert-placeholder">Simplilearn Ethical Hacking 101</div>
+                    </div>
+                    <div class="cert-content">
+                        <h3>Ethical Hacking 101</h3>
+                        <p>Simplilearn — Oct 2025</p>
+                        <span class="badge-cyber">Cybersecurity</span>
+                    </div>
+                </article>
+                <article class="cert-card glass" data-aos="fade-up" data-aos-delay="400">
+                    <div class="cert-image">
+                        <img src="public/certificates/tutedude-web-dev-hackathon.jpg" alt="Tutedude Web Dev Hackathon" class="cert-img" data-cert="Tutedude Web Dev Hackathon">
+                        <div class="cert-placeholder">Tutedude Web Dev Hackathon</div>
+                    </div>
+                    <div class="cert-content">
+                        <h3>Web Dev Hackathon</h3>
+                        <p>Tutedude — Jul 2025</p>
+                        <span class="badge-hack">Hackathon</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Tools Section -->
+    <section id="ai-tools" class="ai-tools">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <p class="section-label">AI Tools</p>
+                <h2 class="section-title">AI Tools I Use Daily</h2>
+            </div>
+            <div class="ai-tools-grid">
+                <div class="tool-card glass" data-aos="fade-up" data-aos-delay="100">
+                    <h3>Cursor</h3>
+                    <p>AI-powered code editor</p>
+                </div>
+                <div class="tool-card glass" data-aos="fade-up" data-aos-delay="150">
+                    <h3>Windsurf</h3>
+                    <p>Agentic AI IDE for building full projects</p>
+                </div>
+                <div class="tool-card glass" data-aos="fade-up" data-aos-delay="200">
+                    <h3>Gemini</h3>
+                    <p>Google AI for research and learning</p>
+                </div>
+                <div class="tool-card glass" data-aos="fade-up" data-aos-delay="250">
+                    <h3>Claude</h3>
+                    <p>Anthropic AI for code review and planning</p>
+                </div>
+                <div class="tool-card glass" data-aos="fade-up" data-aos-delay="300">
+                    <h3>ChatGPT</h3>
+                    <p>OpenAI for debugging and problem solving</p>
+                </div>
+                <div class="tool-card glass" data-aos="fade-up" data-aos-delay="350">
+                    <h3>Canva</h3>
+                    <p>Design tool for UI mockups and graphics</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-left" data-aos="fade-up">
+                    <p class="section-label">Contact</p>
+                    <h2 class="section-title">Let's Connect</h2>
+                    <p class="contact-subtitle">I am open to internship opportunities, collaborations, and project discussions.</p>
+                    <div class="social-links">
+                        <a href="https://github.com/ABHISHEK120906" target="_blank" class="social-btn glass">
+                            <span>GitHub</span>
+                            <span class="text-muted">github.com/ABHISHEK120906</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/abhishek-mutthalkar-93726b377" target="_blank" class="social-btn glass">
+                            <span>LinkedIn</span>
+                            <span class="text-muted">linkedin.com/in/abhishek-mutthalkar-93726b377</span>
+                        </a>
+                        <a href="mailto:abhishekmutthalkar10@gmail.com" class="social-btn glass">
+                            <span>Email</span>
+                            <span class="text-muted">abhishekmutthalkar10@gmail.com</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-right" data-aos="fade-up" data-aos-delay="100">
+                    <form class="contact-form glass" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" placeholder="Your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="you@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" placeholder="Tell me about your project" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-full">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <p class="footer-text">Built by Abhishek Mutthalkar © 2026 — Designed with passion</p>
+                    <p class="footer-sub">Powered by Next.js & Tailwind CSS</p>
+                </div>
+                <div class="footer-links">
+                    <a href="https://github.com/ABHISHEK120906" target="_blank">GitHub</a>
+                    <a href="https://www.linkedin.com/in/abhishek-mutthalkar-93726b377" target="_blank">LinkedIn</a>
+                    <a href="mailto:abhishekmutthalkar10@gmail.com">Email</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Certificate Modal -->
+    <div class="modal" id="certModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">✕</button>
+            <img id="modalImage" src="" alt="Certificate">
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="js/effects.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/scrollEffects.js"></script>
+</body>
+</html>
